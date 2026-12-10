@@ -1,0 +1,10 @@
+{
+  "detect_thresh": 7.0,
+  "conc_p1": 0.75,
+  "conc_p2": 0.45,
+  "butter_degree": 0.25,
+  "entropy_bins": 16,
+  "g2_presmooth": 3.0,
+  "g2_mtol": 0.05,
+  "g2_ftol": 0.1
+}

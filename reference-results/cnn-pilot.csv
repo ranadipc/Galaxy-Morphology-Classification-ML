@@ -1,0 +1,2 @@
+"experiment","arch","channels","n_params","epochs_run","best_epoch","train_time_s","OA","balanced_accuracy","f1_macro","AUC","P_Elliptical","R_Elliptical","P_Spiral","R_Spiral","AUC_ovr","P_Barred Spiral","R_Barred Spiral"
+"3class r-band SmallCNN (as paper)","smallcnn","1","1173411","14","11","1349.088674068451","0.8838821490467937","0.860044328243491","0.8683709576833873","","0.9373737373737374","0.9243027888446216","0.8350730688935282","0.8948545861297539","0.9679025288194408","0.8666666666666667","0.7609756097560976"
